@@ -8,7 +8,7 @@
    - [Capítulo 7 - Mapeado sparse global, asociación, fusión y optimización](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-7-%E2%80%90-Mapeado-sparse-global,-asociaci%C3%B3n,-fusi%C3%B3n-y-optimizaci%C3%B3n)
    - [Capítulo 8 - Fiduciales visuales y estimación de pose sin Ground Truth](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-8-%E2%80%90-Fiduciales-visuales-y-estimaci%C3%B3n-de-pose-sin-Ground-Truth)
    - [Capítulo 9 - Asignación de tareas y planificación cooperativa](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-9-%E2%80%90-Asignaci%C3%B3n-de-tareas-y-planificaci%C3%B3n-cooperativa)
-   - [Capítulo 10 - Interfaz 3D de supervisión y operación]()
+   - [Capítulo 10 - Interfaz 3D de supervisión y operación](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-10-%E2%80%90-Interfaz-3D-de-supervisi%C3%B3n-y-operaci%C3%B3n)
    - [Capítulo 11 - Reconstrucción densa global multi-dron]()
    - [Capítulo 12 - Diseño experimental y validación]()
    - [Capítulo 13 - Resultados y discusión]()
