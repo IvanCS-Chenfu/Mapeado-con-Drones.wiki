@@ -6,7 +6,7 @@
    - [Capítulo 5 - Arquitectura del sistema](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-5-%E2%80%90-Arquitectura-del-sistema)
    - [Capítulo 6 - Entorno de simulación, modelado y control del UAV](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-6-%E2%80%90-Entorno-de-simulaci%C3%B3n,-modelado-y-control-del-UAV)
    - [Capítulo 7 - Mapeado sparse global, asociación, fusión y optimización](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-7-%E2%80%90-Mapeado-sparse-global,-asociaci%C3%B3n,-fusi%C3%B3n-y-optimizaci%C3%B3n)
-   - [Capítulo 8 - Fiduciales visuales y estimación de pose sin Ground Truth]()
+   - [Capítulo 8 - Fiduciales visuales y estimación de pose sin Ground Truth](https://github.com/IvanCS-Chenfu/Mapeado-con-Drones/wiki/Cap%C3%ADtulo-8-%E2%80%90-Fiduciales-visuales-y-estimaci%C3%B3n-de-pose-sin-Ground-Truth)
    - [Capítulo 9 - Asignación de tareas y planificación cooperativa]()
    - [Capítulo 10 - Interfaz 3D de supervisión y operación]()
    - [Capítulo 11 - Reconstrucción densa global multi-dron]()
